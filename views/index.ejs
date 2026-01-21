@@ -4,6 +4,11 @@
     <meta charset="utf-8" />
     <meta content="width=device-width, initial-scale=1.0" name="viewport" />
     <title>DSC Secure | Modern Digital Identity</title>
+    <!-- Preconnect to Google Fonts for faster font loading -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <!-- Preload Hero Image (LCP) to improve initial load time -->
+    <link rel="preload" as="image" href="/images/dsc-visual.png">
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet" />
     <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="/style.css">
@@ -261,7 +266,8 @@
                         </div>
                     </div>
                     <div class="rounded-3xl border border-white/10 p-4 bg-white/5 backdrop-blur-sm">
-                        <img alt="Process Graphic" class="rounded-2xl w-full shadow-2xl" data-alt="Dashboard interface for digital signatures" src="/images/process-graphic.png"/>
+                        <!-- Lazy load off-screen image to improve initial page load -->
+                        <img alt="Process Graphic" class="rounded-2xl w-full shadow-2xl" data-alt="Dashboard interface for digital signatures" src="/images/process-graphic.png" loading="lazy" decoding="async"/>
                     </div>
                 </div>
             </div>
