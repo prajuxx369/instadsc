@@ -6,9 +6,10 @@
     <title>DSC Secure | Modern Digital Identity</title>
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet" />
     <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet" />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
     <link rel="stylesheet" href="/style.css">
 </head>
-<body class="bg-background-light dark:bg-background-dark font-display text-[#0d121b] dark:text-white transition-colors duration-300">
+<body class="bg-background-light dark:bg-background-dark font-display text-[#0d121b] dark:text-white transition-colors duration-300 overflow-x-hidden">
     <!-- Navigation -->
     <header class="sticky top-0 z-50 glass border-b border-gray-200 dark:border-gray-800">
         <div class="max-w-[1200px] mx-auto px-6 h-20 flex items-center justify-between">
@@ -36,8 +37,8 @@
         <!-- Hero Section -->
         <section class="max-w-[1200px] mx-auto px-6 py-16 md:py-24">
             <div class="grid md:grid-cols-2 gap-12 items-center">
-                <div class="space-y-8">
-                    <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-primary/10 text-primary text-xs font-bold uppercase tracking-wider">
+                <div class="space-y-8" data-aos="fade-up" data-aos-duration="1000">
+                    <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-primary/10 text-primary text-xs font-bold uppercase tracking-wider animate-float-delayed">
                         <span class="material-symbols-outlined text-sm">bolt</span>
                         New: Paperless e-KYC 2.0
                     </div>
@@ -48,10 +49,10 @@
                         Fast, paperless, and legally compliant Digital Signature Certificates for individuals and enterprises. Trusted by over 500,000 users worldwide.
                     </p>
                     <div class="flex flex-wrap gap-4">
-                        <button class="bg-primary text-white font-bold px-8 py-4 rounded-xl hover:scale-[1.02] transition-all shadow-xl shadow-primary/25">
+                        <button class="bg-primary text-white font-bold px-8 py-4 rounded-xl hover:scale-[1.02] transition-all shadow-xl shadow-primary/25 hover:shadow-primary/40">
                             Start Configuration
                         </button>
-                        <button class="glass font-bold px-8 py-4 rounded-xl border border-gray-200 dark:border-gray-700 hover:bg-gray-50 dark:hover:bg-gray-800 transition-all">
+                        <button class="glass font-bold px-8 py-4 rounded-xl border border-gray-200 dark:border-gray-700 hover:bg-gray-50 dark:hover:bg-gray-800 transition-all hover:-translate-y-1">
                             View Pricing
                         </button>
                     </div>
@@ -66,11 +67,11 @@
                         </p>
                     </div>
                 </div>
-                <div class="relative">
-                    <div class="absolute -inset-4 bg-primary/20 blur-3xl rounded-full"></div>
-                    <div class="relative rounded-2xl overflow-hidden shadow-2xl border border-white/20">
+                <div class="relative" data-aos="zoom-in" data-aos-duration="1200" data-aos-delay="200">
+                    <div class="absolute -inset-4 bg-primary/20 blur-3xl rounded-full animate-pulse"></div>
+                    <div class="relative rounded-2xl overflow-hidden shadow-2xl border border-white/20 animate-float">
                         <img alt="DSC Visual" class="w-full aspect-video md:aspect-square object-cover" data-alt="Modern office workspace with digital security visual" src="/images/dsc-visual.png"/>
-                        <div class="absolute bottom-6 left-6 right-6 glass p-4 rounded-xl flex items-center gap-4">
+                        <div class="absolute bottom-6 left-6 right-6 glass p-4 rounded-xl flex items-center gap-4 animate-float-delayed">
                             <div class="size-12 rounded-lg bg-green-500/20 flex items-center justify-center text-green-600">
                                 <span class="material-symbols-outlined">security</span>
                             </div>
@@ -83,14 +84,55 @@
                 </div>
             </div>
         </section>
+
+        <!-- Why Choose Us Section -->
+        <section class="py-20 bg-gray-50 dark:bg-gray-900/50" data-aos="fade-up">
+            <div class="max-w-[1200px] mx-auto px-6">
+                <div class="text-center mb-16">
+                    <h2 class="text-3xl md:text-4xl font-extrabold tracking-tight mb-4">Why Choose DSC Secure?</h2>
+                    <p class="text-slate-custom dark:text-gray-400 text-lg max-w-2xl mx-auto">We've simplified the entire digital signature process to make it faster, safer, and easier for everyone.</p>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                    <div class="bg-white dark:bg-gray-800 p-8 rounded-3xl shadow-sm hover:shadow-xl transition-all duration-300 hover:-translate-y-2 group" data-aos="fade-up" data-aos-delay="100">
+                        <div class="size-14 rounded-2xl bg-orange-50 dark:bg-orange-900/20 flex items-center justify-center text-orange-500 mb-6 group-hover:rotate-6 transition-transform">
+                            <span class="material-symbols-outlined text-3xl">bolt</span>
+                        </div>
+                        <h3 class="text-xl font-bold mb-3">Lightning Fast</h3>
+                        <p class="text-slate-custom dark:text-gray-400">Get your certificate approved and ready for download in as little as 10 minutes.</p>
+                    </div>
+                    <div class="bg-white dark:bg-gray-800 p-8 rounded-3xl shadow-sm hover:shadow-xl transition-all duration-300 hover:-translate-y-2 group" data-aos="fade-up" data-aos-delay="200">
+                        <div class="size-14 rounded-2xl bg-blue-50 dark:bg-blue-900/20 flex items-center justify-center text-blue-500 mb-6 group-hover:rotate-6 transition-transform">
+                            <span class="material-symbols-outlined text-3xl">lock</span>
+                        </div>
+                        <h3 class="text-xl font-bold mb-3">Bank-Grade Security</h3>
+                        <p class="text-slate-custom dark:text-gray-400">FIPS 140-2 Level 2 compliant USB tokens and 2048-bit SHA2 encryption.</p>
+                    </div>
+                    <div class="bg-white dark:bg-gray-800 p-8 rounded-3xl shadow-sm hover:shadow-xl transition-all duration-300 hover:-translate-y-2 group" data-aos="fade-up" data-aos-delay="300">
+                        <div class="size-14 rounded-2xl bg-purple-50 dark:bg-purple-900/20 flex items-center justify-center text-purple-500 mb-6 group-hover:rotate-6 transition-transform">
+                            <span class="material-symbols-outlined text-3xl">support_agent</span>
+                        </div>
+                        <h3 class="text-xl font-bold mb-3">Expert Support</h3>
+                        <p class="text-slate-custom dark:text-gray-400">Our dedicated team is available via phone, chat, and email to assist you 24/7.</p>
+                    </div>
+                    <div class="bg-white dark:bg-gray-800 p-8 rounded-3xl shadow-sm hover:shadow-xl transition-all duration-300 hover:-translate-y-2 group" data-aos="fade-up" data-aos-delay="400">
+                        <div class="size-14 rounded-2xl bg-green-50 dark:bg-green-900/20 flex items-center justify-center text-green-500 mb-6 group-hover:rotate-6 transition-transform">
+                            <span class="material-symbols-outlined text-3xl">eco</span>
+                        </div>
+                        <h3 class="text-xl font-bold mb-3">100% Paperless</h3>
+                        <p class="text-slate-custom dark:text-gray-400">Say goodbye to physical documents. Complete the entire process digitally.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
         <!-- Configuration Wizard Section -->
-        <section class="bg-white/50 dark:bg-black/20 py-24">
+        <section class="bg-white/50 dark:bg-black/20 py-24" data-aos="fade-up">
             <div class="max-w-[1200px] mx-auto px-6">
                 <div class="text-center mb-16 space-y-4">
                     <h2 class="text-3xl md:text-4xl font-extrabold tracking-tight">Configuration Wizard</h2>
                     <p class="text-slate-custom dark:text-gray-400 text-lg">Finding the right certificate path takes less than 30 seconds.</p>
                 </div>
-                <div class="max-w-4xl mx-auto glass p-8 md:p-12 rounded-3xl shadow-2xl shadow-gray-200/50 dark:shadow-none border border-white/50">
+                <div class="max-w-4xl mx-auto glass p-8 md:p-12 rounded-3xl shadow-2xl shadow-gray-200/50 dark:shadow-none border border-white/50 hover:shadow-primary/10 transition-shadow duration-500">
                     <div class="mb-10">
                         <h3 class="text-xl font-bold mb-6">1. Choose your user category</h3>
                         <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
@@ -159,19 +201,19 @@
             </div>
         </section>
         <!-- Types of DSC Grid -->
-        <section class="max-w-[1200px] mx-auto px-6 py-24">
+        <section class="max-w-[1200px] mx-auto px-6 py-24" data-aos="fade-up">
             <div class="flex flex-col md:flex-row md:items-end justify-between mb-16 gap-6">
                 <div class="max-w-2xl">
                     <h2 class="text-3xl md:text-4xl font-extrabold tracking-tight mb-4">Choose Your Certificate Class</h2>
                     <p class="text-slate-custom dark:text-gray-400 text-lg leading-relaxed">We offer various levels of security based on your specific legal and business requirements.</p>
                 </div>
-                <button class="text-primary font-bold flex items-center gap-2 hover:gap-3 transition-all">
+                <button class="text-primary font-bold flex items-center gap-2 hover:gap-3 transition-all hover:text-primary/80">
                     Compare All Features <span class="material-symbols-outlined">arrow_forward</span>
                 </button>
             </div>
             <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
                 <!-- Class 3 Card -->
-                <div class="group p-8 rounded-3xl bg-white dark:bg-gray-800/50 border border-gray-100 dark:border-gray-800 hover:shadow-2xl transition-all hover:-translate-y-1">
+                <div class="group p-8 rounded-3xl bg-white dark:bg-gray-800/50 border border-gray-100 dark:border-gray-800 hover:shadow-2xl transition-all hover:-translate-y-2 hover:border-primary/20" data-aos="fade-up" data-aos-delay="100">
                     <div class="size-14 rounded-2xl bg-blue-50 dark:bg-blue-900/30 flex items-center justify-center text-primary mb-6 group-hover:scale-110 transition-transform">
                         <span class="material-symbols-outlined text-3xl">workspace_premium</span>
                     </div>
@@ -190,7 +232,7 @@
                     <a class="inline-block w-full text-center py-3 rounded-xl border border-primary text-primary font-bold hover:bg-primary hover:text-white transition-all" href="#">Learn More</a>
                 </div>
                 <!-- DGFT Card -->
-                <div class="group p-8 rounded-3xl bg-white dark:bg-gray-800/50 border border-gray-100 dark:border-gray-800 hover:shadow-2xl transition-all hover:-translate-y-1">
+                <div class="group p-8 rounded-3xl bg-white dark:bg-gray-800/50 border border-gray-100 dark:border-gray-800 hover:shadow-2xl transition-all hover:-translate-y-2 hover:border-indigo-600/20" data-aos="fade-up" data-aos-delay="200">
                     <div class="size-14 rounded-2xl bg-indigo-50 dark:bg-indigo-900/30 flex items-center justify-center text-indigo-600 mb-6 group-hover:scale-110 transition-transform">
                         <span class="material-symbols-outlined text-3xl">public</span>
                     </div>
@@ -209,7 +251,7 @@
                     <a class="inline-block w-full text-center py-3 rounded-xl border border-indigo-600 text-indigo-600 font-bold hover:bg-indigo-600 hover:text-white transition-all" href="#">Learn More</a>
                 </div>
                 <!-- Foreign Card -->
-                <div class="group p-8 rounded-3xl bg-white dark:bg-gray-800/50 border border-gray-100 dark:border-gray-800 hover:shadow-2xl transition-all hover:-translate-y-1">
+                <div class="group p-8 rounded-3xl bg-white dark:bg-gray-800/50 border border-gray-100 dark:border-gray-800 hover:shadow-2xl transition-all hover:-translate-y-2 hover:border-slate-700/20" data-aos="fade-up" data-aos-delay="300">
                     <div class="size-14 rounded-2xl bg-slate-100 dark:bg-slate-700/50 flex items-center justify-center text-slate-700 dark:text-slate-300 mb-6 group-hover:scale-110 transition-transform">
                         <span class="material-symbols-outlined text-3xl">language</span>
                     </div>
@@ -230,29 +272,29 @@
             </div>
         </section>
         <!-- Process Section -->
-        <section class="bg-[#0d121b] text-white py-24 overflow-hidden relative">
-            <div class="absolute top-0 right-0 w-1/3 h-full bg-primary/10 blur-[100px] rounded-full"></div>
+        <section class="bg-[#0d121b] text-white py-24 overflow-hidden relative" data-aos="fade-up">
+            <div class="absolute top-0 right-0 w-1/3 h-full bg-primary/10 blur-[100px] rounded-full animate-pulse"></div>
             <div class="max-w-[1200px] mx-auto px-6 relative z-10">
                 <div class="grid lg:grid-cols-2 gap-20 items-center">
-                    <div>
+                    <div data-aos="fade-right">
                         <h2 class="text-4xl md:text-5xl font-extrabold mb-8">How it Works</h2>
                         <div class="space-y-12">
-                            <div class="flex gap-6">
-                                <div class="size-12 rounded-full bg-primary/20 flex items-center justify-center text-primary font-black shrink-0">1</div>
+                            <div class="flex gap-6 group">
+                                <div class="size-12 rounded-full bg-primary/20 flex items-center justify-center text-primary font-black shrink-0 group-hover:bg-primary group-hover:text-white transition-all">1</div>
                                 <div>
                                     <h4 class="text-xl font-bold mb-2">Configure &amp; Pay</h4>
                                     <p class="text-gray-400">Choose your certificate type and complete the secure payment process online.</p>
                                 </div>
                             </div>
-                            <div class="flex gap-6">
-                                <div class="size-12 rounded-full bg-primary/20 flex items-center justify-center text-primary font-black shrink-0">2</div>
+                            <div class="flex gap-6 group">
+                                <div class="size-12 rounded-full bg-primary/20 flex items-center justify-center text-primary font-black shrink-0 group-hover:bg-primary group-hover:text-white transition-all">2</div>
                                 <div>
                                     <h4 class="text-xl font-bold mb-2">e-KYC Verification</h4>
                                     <p class="text-gray-400">Complete video verification and document upload in under 5 minutes from your dashboard.</p>
                                 </div>
                             </div>
-                            <div class="flex gap-6">
-                                <div class="size-12 rounded-full bg-primary/20 flex items-center justify-center text-primary font-black shrink-0">3</div>
+                            <div class="flex gap-6 group">
+                                <div class="size-12 rounded-full bg-primary/20 flex items-center justify-center text-primary font-black shrink-0 group-hover:bg-primary group-hover:text-white transition-all">3</div>
                                 <div>
                                     <h4 class="text-xl font-bold mb-2">Instant Download</h4>
                                     <p class="text-gray-400">Once approved, download your DSC instantly or request a physical crypto-token delivery.</p>
@@ -260,21 +302,56 @@
                             </div>
                         </div>
                     </div>
-                    <div class="rounded-3xl border border-white/10 p-4 bg-white/5 backdrop-blur-sm">
+                    <div class="rounded-3xl border border-white/10 p-4 bg-white/5 backdrop-blur-sm" data-aos="fade-left">
                         <img alt="Process Graphic" class="rounded-2xl w-full shadow-2xl" data-alt="Dashboard interface for digital signatures" src="/images/process-graphic.png"/>
                     </div>
                 </div>
             </div>
         </section>
+
+        <!-- FAQ Section -->
+        <section class="max-w-[800px] mx-auto px-6 py-24" data-aos="fade-up">
+            <h2 class="text-3xl md:text-4xl font-extrabold tracking-tight text-center mb-12">Frequently Asked Questions</h2>
+            <div class="space-y-4">
+                <details class="group p-6 rounded-2xl bg-white dark:bg-gray-800/50 border border-gray-200 dark:border-gray-800 open:shadow-lg transition-all cursor-pointer">
+                    <summary class="flex justify-between items-center font-bold text-lg list-none">
+                        What documents do I need for DSC?
+                        <span class="material-symbols-outlined transition-transform group-open:rotate-180">expand_more</span>
+                    </summary>
+                    <p class="text-slate-custom dark:text-gray-400 mt-4 leading-relaxed">
+                        For Paperless DSC, you only need your Aadhaar / Pan card. The entire process is digital and uses video verification.
+                    </p>
+                </details>
+                <details class="group p-6 rounded-2xl bg-white dark:bg-gray-800/50 border border-gray-200 dark:border-gray-800 open:shadow-lg transition-all cursor-pointer">
+                    <summary class="flex justify-between items-center font-bold text-lg list-none">
+                        How long does it take to get approval?
+                        <span class="material-symbols-outlined transition-transform group-open:rotate-180">expand_more</span>
+                    </summary>
+                    <p class="text-slate-custom dark:text-gray-400 mt-4 leading-relaxed">
+                        Approvals are typically processed within 10-30 minutes after successful video verification and payment during business hours.
+                    </p>
+                </details>
+                <details class="group p-6 rounded-2xl bg-white dark:bg-gray-800/50 border border-gray-200 dark:border-gray-800 open:shadow-lg transition-all cursor-pointer">
+                    <summary class="flex justify-between items-center font-bold text-lg list-none">
+                        Is the USB Token mandatory?
+                        <span class="material-symbols-outlined transition-transform group-open:rotate-180">expand_more</span>
+                    </summary>
+                    <p class="text-slate-custom dark:text-gray-400 mt-4 leading-relaxed">
+                        Yes, for Class 3 DSC, storing the certificate on a FIPS-certified USB cryptographic token is mandatory by CCA guidelines for security.
+                    </p>
+                </details>
+            </div>
+        </section>
+
         <!-- CTA Section -->
-        <section class="max-w-[1200px] mx-auto px-6 py-24 text-center">
-            <div class="glass p-12 md:p-20 rounded-[3rem] border border-white relative overflow-hidden">
-                <div class="absolute inset-0 bg-primary/5 -z-10"></div>
+        <section class="max-w-[1200px] mx-auto px-6 py-24 text-center" data-aos="zoom-in">
+            <div class="glass p-12 md:p-20 rounded-[3rem] border border-white relative overflow-hidden group">
+                <div class="absolute inset-0 bg-primary/5 -z-10 transition-colors group-hover:bg-primary/10"></div>
                 <h2 class="text-4xl md:text-5xl font-black mb-6">Ready to secure your digital identity?</h2>
                 <p class="text-slate-custom dark:text-gray-400 text-lg mb-10 max-w-2xl mx-auto">Join thousands of businesses who have simplified their documentation with DSC Secure.</p>
                 <div class="flex flex-col sm:flex-row gap-4 justify-center">
-                    <button class="bg-primary text-white font-bold px-10 py-5 rounded-2xl hover:scale-105 transition-all shadow-2xl shadow-primary/40">Get My Certificate Now</button>
-                    <button class="bg-white dark:bg-gray-800 text-[#0d121b] dark:text-white font-bold px-10 py-5 rounded-2xl border border-gray-200 dark:border-gray-700 hover:bg-gray-50 transition-all">Talk to Sales</button>
+                    <button class="bg-primary text-white font-bold px-10 py-5 rounded-2xl hover:scale-105 transition-all shadow-2xl shadow-primary/40 hover:shadow-primary/60">Get My Certificate Now</button>
+                    <button class="bg-white dark:bg-gray-800 text-[#0d121b] dark:text-white font-bold px-10 py-5 rounded-2xl border border-gray-200 dark:border-gray-700 hover:bg-gray-50 transition-all hover:-translate-y-1">Talk to Sales</button>
                 </div>
             </div>
         </section>
@@ -337,5 +414,14 @@
             </div>
         </div>
     </footer>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            once: true,
+            offset: 50,
+            duration: 800,
+            easing: 'ease-out-cubic',
+        });
+    </script>
 </body>
 </html>
